@@ -95,7 +95,7 @@ export default function Scene07Testimonials() {
 
               {/* Quote */}
               <p className="font-heading text-2xl md:text-3xl lg:text-4xl leading-snug font-light text-foreground/90">
-                "{testimonials[activeIndex].quote}"
+                &quot;{testimonials[activeIndex].quote}&quot;
               </p>
 
               {/* Author & Counter */}

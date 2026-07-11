@@ -8,6 +8,7 @@ import { Perf } from "r3f-perf";
 import * as THREE from "three";
 
 // --- Glass Ribbon Component ---
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 function GlassRibbon({ curvePoints, speed = 1, floatIntensity = 0.5, rotationIntensity = 0.5, ...props }: any) {
   const meshRef = useRef<THREE.Mesh>(null);
   
