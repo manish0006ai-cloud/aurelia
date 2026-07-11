@@ -56,7 +56,7 @@ export default function Scene03Transformation() {
           
           <div className="absolute inset-x-0 bottom-0 p-8 lg:p-12 flex flex-col justify-end h-full bg-gradient-to-t from-background/90 via-background/40 to-transparent">
             <p className="font-heading text-2xl lg:text-3xl text-foreground/90 font-light leading-snug">
-              "It is not about changing who you are. It is about removing the noise so your true form can be seen."
+              &quot;It is not about changing who you are. It is about removing the noise so your true form can be seen.&quot;
             </p>
             <div className="mt-8 flex items-center gap-4">
               <div className="h-px w-12 bg-primary/50" />
