@@ -28,7 +28,7 @@ export default function Scene01Hero() {
         rotateX: 0,
         duration: 1.2,
         stagger: 0.05,
-        ease: motion.ease.luxury,
+        ease: "power3.out",
       });
     }
 
@@ -40,7 +40,7 @@ export default function Scene01Hero() {
       opacity: 1,
       y: 0,
       duration: 1.0,
-      ease: motion.ease.luxury,
+      ease: "power3.out",
     }, "-=0.8");
 
     // 2.2s: Buttons reveal
@@ -51,7 +51,7 @@ export default function Scene01Hero() {
       opacity: 1,
       y: 0,
       duration: 1.0,
-      ease: motion.ease.luxury,
+      ease: "power3.out",
     }, "-=0.6");
 
     return () => {

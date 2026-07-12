@@ -66,8 +66,7 @@ function LuxuryParticles({ count = 1000 }) {
         <bufferAttribute
           attach="attributes-position"
           count={positions.length / 3}
-          array={positions}
-          itemSize={3}
+          args={[positions, 3]}
         />
       </bufferGeometry>
       <pointsMaterial
@@ -169,7 +168,7 @@ export default function SceneHero3D({ debug = false }: { debug?: boolean }) {
         <LuxuryParticles count={particleCount} />
 
         {/* Post Processing: Subtle Depth of Field */}
-        <EffectComposer disableNormalPass>
+        <EffectComposer>
           <DepthOfField 
             focusDistance={0.02} 
             focalLength={0.1} 
