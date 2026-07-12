@@ -19,7 +19,7 @@ export default function CinematicLoader() {
       opacity: 1,
       scale: 1,
       duration: 1.2,
-      ease: motion.ease.luxury,
+      ease: "power3.out",
     }, "+=0.2"); // Slight delay to ensure black screen is perceived
 
     // 1.0s: Luxury particle movement (simulated via subtle noise/gradient shift)
@@ -34,7 +34,7 @@ export default function CinematicLoader() {
     tl.to(".loader-progress", {
       scaleX: 1,
       duration: 1.5,
-      ease: motion.ease.luxury,
+      ease: "power3.out",
     }, "-=1.5");
 
     // 2.2s: Loader fades out to reveal Hero
