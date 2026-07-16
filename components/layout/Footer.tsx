@@ -1,83 +1,81 @@
 "use client";
 
+import Link from "next/link";
+
+const FacebookIcon = ({ className }: { className?: string }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+);
+
+const TwitterIcon = ({ className }: { className?: string }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+);
+
+const InstagramIcon = ({ className }: { className?: string }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+);
+
+const YoutubeIcon = ({ className }: { className?: string }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+);
+
 export default function Footer() {
   return (
-    <footer className="relative w-full bg-background border-t border-border/20 pt-24 pb-12 px-6">
-      <div className="max-w-7xl w-full mx-auto grid grid-cols-1 md:grid-cols-4 gap-16 md:gap-8">
-        
-        {/* Brand */}
-        <div className="md:col-span-1 space-y-6">
-          <h2 className="font-heading text-4xl font-light text-white flex items-baseline">
-            Zen<span className="text-6xl text-primary font-normal leading-none ml-1 drop-shadow-[0_0_20px_rgba(212,175,55,0.8)]">X</span>
-          </h2>
-          <p className="font-sans text-sm text-foreground/80 leading-relaxed max-w-xs">
-            A sanctuary for uncompromising beauty and absolute equilibrium.
-          </p>
-        </div>
-
-        {/* Links */}
-        <div className="space-y-6">
-          <h4 className="font-sans text-[10px] uppercase tracking-widest text-primary/80">Menu</h4>
-          <ul className="space-y-4">
-            {[
-              { label: "The Philosophy", id: "philosophy" },
-              { label: "The Transformation", id: "transformation" },
-              { label: "Craft & Services", id: "services" },
-              { label: "Artisans", id: "artisans" }
-            ].map((link) => (
-              <li key={link.id}>
-                <button 
-                  onClick={(e) => {
-                    e.preventDefault();
-                    document.getElementById(link.id)?.scrollIntoView({ behavior: 'smooth' });
-                  }}
-                  className="font-sans text-sm text-foreground/80 hover:text-primary transition-colors text-left"
-                >
-                  {link.label}
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        {/* Socials */}
-        <div className="space-y-6">
-          <h4 className="font-sans text-[10px] uppercase tracking-widest text-primary/80">Connect</h4>
-          <ul className="space-y-4">
-            {["Instagram", "Editorial", "Pinterest"].map((link) => (
-              <li key={link}>
-                <a href="#" className="font-sans text-sm text-foreground/80 hover:text-primary transition-colors">
-                  {link}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        {/* Newsletter */}
-        <div className="md:col-span-1 space-y-6">
-          <h4 className="font-sans text-[10px] uppercase tracking-widest text-primary/80">The Journal</h4>
-          <p className="font-sans text-sm text-foreground/80">Subscribe for insights on architectural hair design and editorial beauty.</p>
-          <div className="relative">
-            <input 
-              type="email" 
-              placeholder="Email address"
-              className="w-full bg-transparent border-b border-border/40 pb-2 font-sans text-sm text-foreground focus:outline-none focus:border-primary transition-colors"
-            />
-            <button className="absolute right-0 bottom-2 text-primary hover:text-white transition-colors">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
-            </button>
+    <footer id="contact" className="w-full bg-[#050505] border-t border-[#262626] pt-16 pb-8 px-6 md:px-12">
+      <div className="container mx-auto max-w-7xl">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+          
+          {/* About Us */}
+          <div className="space-y-4">
+            <h4 className="font-heading text-lg text-[#D4AF37] tracking-widest uppercase mb-6">About Us</h4>
+            <p className="font-sans text-sm text-[#FFFFF0]/70">aureliasalon.com</p>
+            <p className="font-sans text-sm text-[#FFFFF0]/70">info@aureliasalon.com</p>
+            <p className="font-sans text-sm text-[#FFFFF0]/70">(212) 555-7908</p>
           </div>
-        </div>
-      </div>
 
-      <div className="max-w-7xl w-full mx-auto mt-24 pt-8 border-t border-border/20 flex flex-col md:flex-row justify-between items-center gap-4">
-        <span className="font-sans text-[10px] uppercase tracking-widest text-foreground/80">
-          © {new Date().getFullYear()} ZenX Salon. All Rights Reserved.
-        </span>
-        <div className="flex gap-6">
-          <a href="#" className="font-sans text-[10px] uppercase tracking-widest text-foreground/80 hover:text-foreground/80 transition-colors">Privacy</a>
-          <a href="#" className="font-sans text-[10px] uppercase tracking-widest text-foreground/80 hover:text-foreground/80 transition-colors">Terms</a>
+          {/* Contact / Links */}
+          <div className="space-y-4">
+            <h4 className="font-heading text-lg text-[#D4AF37] tracking-widest uppercase mb-6">Contact</h4>
+            <ul className="space-y-3">
+              <li><Link href="/#about" className="font-sans text-sm text-[#FFFFF0]/70 hover:text-[#D4AF37] transition-colors">About Us</Link></li>
+              <li><Link href="/#contact" className="font-sans text-sm text-[#FFFFF0]/70 hover:text-[#D4AF37] transition-colors">Contact Us</Link></li>
+              <li><Link href="/book" className="font-sans text-sm text-[#FFFFF0]/70 hover:text-[#D4AF37] transition-colors">Book Now</Link></li>
+            </ul>
+          </div>
+
+          {/* Socials & Links */}
+          <div className="space-y-4">
+            <div className="flex gap-4 mb-6">
+              <a href="#" className="w-8 h-8 rounded-full border border-[#D4AF37]/50 flex items-center justify-center text-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#050505] transition-colors">
+                <FacebookIcon className="w-4 h-4" />
+              </a>
+              <a href="#" className="w-8 h-8 rounded-full border border-[#D4AF37]/50 flex items-center justify-center text-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#050505] transition-colors">
+                <TwitterIcon className="w-4 h-4" />
+              </a>
+              <a href="#" className="w-8 h-8 rounded-full border border-[#D4AF37]/50 flex items-center justify-center text-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#050505] transition-colors">
+                <InstagramIcon className="w-4 h-4" />
+              </a>
+              <a href="#" className="w-8 h-8 rounded-full border border-[#D4AF37]/50 flex items-center justify-center text-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#050505] transition-colors">
+                <YoutubeIcon className="w-4 h-4" />
+              </a>
+            </div>
+            <ul className="space-y-3">
+              <li><Link href="#services" className="font-sans text-sm text-[#FFFFF0]/70 hover:text-[#D4AF37] transition-colors">Services</Link></li>
+              <li><Link href="#gallery" className="font-sans text-sm text-[#FFFFF0]/70 hover:text-[#D4AF37] transition-colors">Gallery</Link></li>
+              <li><Link href="#team" className="font-sans text-sm text-[#FFFFF0]/70 hover:text-[#D4AF37] transition-colors">Team</Link></li>
+            </ul>
+          </div>
+
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="border-t border-[#262626] pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+          <p className="font-sans text-xs text-[#FFFFF0]/50 tracking-widest">
+            © {new Date().getFullYear()} aureliasalon.com
+          </p>
+          <div className="flex gap-6">
+            <a href="#" className="font-sans text-xs text-[#FFFFF0]/50 hover:text-[#D4AF37] transition-colors tracking-widest uppercase">Privacy</a>
+            <a href="#" className="font-sans text-xs text-[#FFFFF0]/50 hover:text-[#D4AF37] transition-colors tracking-widest uppercase">Terms</a>
+          </div>
         </div>
       </div>
     </footer>

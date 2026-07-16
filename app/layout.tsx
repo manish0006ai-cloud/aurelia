@@ -33,20 +33,20 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "ZenX Salon | Premium Beauty & Hair Experience",
-  description: "An immersive digital luxury experience for ZenX Salon, offering premium beauty services, hair styling, and exclusive transformations.",
-  metadataBase: new URL("https://zenxsalon.com"),
+  title: "Aurélia Salon | Premium Beauty & Hair Experience",
+  description: "An immersive digital luxury experience for Aurélia Salon, offering premium beauty services, hair styling, and exclusive transformations.",
+  metadataBase: new URL("https://aureliasalon.com"),
   openGraph: {
-    title: "ZenX Salon | Premium Beauty & Hair Experience",
-    description: "An immersive digital luxury experience for ZenX Salon.",
-    url: "https://zenxsalon.com",
-    siteName: "ZenX Salon",
+    title: "Aurélia Salon | Premium Beauty & Hair Experience",
+    description: "An immersive digital luxury experience for Aurélia Salon.",
+    url: "https://aureliasalon.com",
+    siteName: "Aurélia Salon",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "ZenX Salon - Luxury Digital Experience",
+        alt: "Aurélia Salon - Luxury Digital Experience",
       },
     ],
     locale: "en_US",
@@ -54,8 +54,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ZenX Salon | Premium Beauty & Hair Experience",
-    description: "An immersive digital luxury experience for ZenX Salon.",
+    title: "Aurélia Salon | Premium Beauty & Hair Experience",
+    description: "An immersive digital luxury experience for Aurélia Salon.",
     images: ["/og-image.jpg"],
   },
   icons: {

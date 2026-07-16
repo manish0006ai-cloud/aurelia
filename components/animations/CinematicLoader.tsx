@@ -62,7 +62,7 @@ export default function CinematicLoader() {
       
       {/* Logo */}
       <h1 className="loader-logo font-heading text-4xl tracking-[0.3em] uppercase opacity-0 scale-95 relative z-10 text-white flex items-baseline">
-        ZEN<span className="text-6xl text-primary font-normal leading-none ml-2 drop-shadow-[0_0_25px_rgba(212,175,55,1)]">X</span>
+        AURÉLIA
       </h1>
 
       {/* Progress Line */}
